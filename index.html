@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08131f"><meta name="description" content="ATHLETIX AI sports training and nutrition companion">
+<link rel="manifest" href="manifest.json"><link rel="stylesheet" href="style.css">
+<title>ATHLETIX AI</title>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="mark">A</span><div><b>ATHLETIX AI</b><small>YOUR EVERYDAY SPORTS COACH</small></div></div><span class="status">● READY</span></header>
+<main>
+<section class="hero"><p class="eyebrow">TRAIN SMART. PLAY STRONG.</p><h1>Build your<br><em>game.</em></h1><p class="sub">A practical training and nutrition companion for every sport.</p><a class="primary" href="#coach">START TRAINING <span>↗</span></a></section>
+<section class="panel" id="coach"><div class="section-head"><div><p class="eyebrow">01 / YOUR PLAN</p><h2>Choose your sport</h2></div><span class="orb">✦</span></div>
+<label for="sport">SPORT OR ACTIVITY</label><select id="sport"><option>Football</option><option>Basketball</option><option>Athletics</option><option>Tennis</option><option>Volleyball</option><option>Swimming</option><option>Rugby</option><option>Cricket</option><option>Badminton</option><option>General fitness</option><option>Other sport</option></select>
+<label for="level">YOUR EXPERIENCE</label><select id="level"><option>Beginner</option><option>Intermediate</option><option>Advanced</option></select>
+<button id="makePlan" class="primary full">CREATE MY SESSION ↗</button>
+<div id="plan" class="result" aria-live="polite"><p class="muted">Your session will appear here. Choose a sport and create your plan.</p></div></section>
+<section class="panel"><div class="section-head"><div><p class="eyebrow">02 / FUEL WELL</p><h2>Food guidance</h2></div><span class="orb">＋</span></div>
+<p class="sub">Food is fuel. Aim for variety, regular meals and enough energy for your activities.</p>
+<div class="food-grid"><article><span class="tag good">ADD MORE OFTEN</span><h3>Everyday fuel</h3><ul><li>Fruits and vegetables</li><li>Rice, potatoes, oats or whole grains</li><li>Beans, eggs, fish or other proteins</li><li>Water throughout the day</li></ul></article><article><span class="tag limit">LIMIT WHEN POSSIBLE</span><h3>Not everyday fuel</h3><ul><li>Very sugary drinks</li><li>Frequent highly processed snacks</li><li>Foods that don't agree with you</li><li>Skipping meals to change your body</li></ul></article></div>
+<p class="note">No food needs to be labelled “bad.” Your needs depend on your age, activity, culture and health. For personal dietary advice, talk with a qualified health professional.</p></section>
+<section class="panel"><div class="section-head"><div><p class="eyebrow">03 / CONSISTENCY</p><h2>Training log</h2></div><span class="orb">✓</span></div>
+<label for="done">WHAT DID YOU PRACTISE TODAY?</label><input id="done" placeholder="e.g. passing drills for 20 minutes">
+<button id="save" class="secondary full">SAVE SESSION</button><div id="log" class="log"></div><button id="clear" class="text-button">Clear training log</button></section>
+</main><footer>ATHLETIX AI <span>Move well. Learn daily. Recover fully.</span></footer>
+<script src="app.js"></script>
+</body></html>
